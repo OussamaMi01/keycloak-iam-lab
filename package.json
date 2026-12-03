@@ -1,0 +1,26 @@
+{
+  "name": "keycloak-iam-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Keycloak OIDC and RBAC lab with a JWT-protected Express API",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test",
+    "test:integration": "bash scripts/smoke-test.sh"
+  },
+  "dependencies": {
+    "dotenv": "16.4.7",
+    "express": "4.21.2",
+    "express-rate-limit": "7.5.0",
+    "helmet": "8.1.0",
+    "jose": "6.1.0"
+  },
+  "devDependencies": {
+    "supertest": "7.1.4"
+  }
+}
